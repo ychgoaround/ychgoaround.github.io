@@ -96,8 +96,8 @@ body.dark .resource-btn { background: #333; }
 .teaser-note { display: block; margin-top: 0.25rem; font-size: 0.8rem; color: var(--text-muted); }
 
 /* VIDEO */
-.vid-wrap { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); background: #000; }
-.vid-wrap video { width: 100%; display: block; aspect-ratio: 16 / 9; }
+.vid-wrap { border-radius: 8px; overflow: hidden; }  /* as the Seen2Scene page: 8 px corners, no shadow */
+.vid-wrap iframe { width: 100%; display: block; aspect-ratio: 16 / 9; border: 0; }
 
 /* BEFORE / AFTER (hero) */
 .ba-compare {
@@ -301,14 +301,12 @@ body.dark .theme-toggle { background: #222; border-color: #333; color: #ccc; box
   </div>
 </section>
 
-<!-- VIDEO (TODO: replace by a YouTube embed once uploaded) -->
+<!-- VIDEO: YouTube embed (public 2026-12-08); the former self-hosted MP4 is no longer used -->
 <section class="sec sec-alt" id="video">
   <div class="sec-inner">
     <h2 class="sec-title">Video</h2>
     <div class="vid-wrap">
-      <video controls playsinline preload="none" poster="static/images/video_poster.jpg">
-        <source src="static/videos/supp/gencomplete_video.mp4" type="video/mp4">
-      </video>
+      <iframe src="https://www.youtube.com/embed/3GwDsx0iS1g" title="GenComplete: Scan Completion with Generative Shape Priors" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
   </div>
 </section>
