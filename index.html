@@ -58,6 +58,52 @@
             </table>
             <table style="width:100%;border:0;border-spacing:0;margin:0 auto;">
               <tbody>
+                <tr onmouseout="gencomplete_stop()" onmouseover="gencomplete_start()">
+                  <td style="padding:40px;width:25%;vertical-align:middle;">
+                    <!-- thumbnail: the input scan; hover shows the completion (the hero images of the project page) -->
+                    <div class="one">
+                      <div class="two" id="gencomplete_image">
+                        <img src="projects/GenComplete/static/images/teaser_completion_white.jpg" alt="GenComplete completion" style="width:200px;height:160px;object-fit:cover;">
+                      </div>
+                      <img src="projects/GenComplete/static/images/teaser_input_white.jpg" alt="input scan" style="width:200px;height:160px;object-fit:cover;">
+                    </div>
+                    <script type="text/javascript">
+                      function gencomplete_start() {
+                        document.getElementById('gencomplete_image').style.opacity = "1";
+                      }
+
+                      function gencomplete_stop() {
+                        document.getElementById('gencomplete_image').style.opacity = "0";
+                      }
+                      gencomplete_stop();
+                    </script>
+                  </td>
+                  <td style="padding:20px;width:75%;vertical-align:middle;">
+                    <div style="margin-top: -10px;">
+                      <span class="papertitle">GenComplete: Scan Completion with Generative Shape Priors</span>
+                    </div>
+                    <br>
+                    <strong>Yu Chi</strong>,
+                    <a href="https://quan-meng.github.io">Quan Meng</a>,
+                    <a href="https://scholar.google.com/citations?user=CDy95WwAAAAJ&amp;hl=en">Jozef Hladk&yacute;</a>,
+                    <a href="https://www.3dunderstanding.org/team.html">Angela Dai</a>,
+                    <a href="https://niessnerlab.org">Matthias Nie&szlig;ner</a>
+                    <br>
+                    <em>arXiv</em>, 2026
+                    <br>
+                    <a href="https://ychgoaround.github.io/projects/GenComplete/">project page</a>
+                    /
+                    <a href="https://arxiv.org/abs/2612.09978">arXiv</a>
+                    /
+                    <a href="https://www.youtube.com/watch?v=3GwDsx0iS1g">video</a>
+                    /
+                    <a href="https://github.com/ychgoaround/GenComplete">code</a>
+                    <p></p>
+                    <p>
+                      Completing real-world indoor scans with generative shape priors, conditioned on the scan and optionally on posed RGB images.
+                    </p>
+                  </td>
+                </tr>
                 <tr onmouseout="nuvo_stop()" onmouseover="nuvo_start()">
                   <td style="padding:40px;width:25%;vertical-align:middle;">
                     <div class="one" style="margin-top: 5px;">
