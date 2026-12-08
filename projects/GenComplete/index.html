@@ -260,9 +260,9 @@ body.dark .theme-toggle { background: #222; border-color: #333; color: #ccc; box
     </p>
     <p class="affiliation"><span class="author"><sup>1</sup>Technical University of Munich</span> <span class="author"><sup>2</sup>Huawei Technologies Ltd.</span></p>
     <div class="resource-btns">
-      <!-- TODO(links): Paper / arXiv: remove "disabled" and set href when available. Code = repo created by the author 2026-11-30 (README only for now) -->
-      <a class="resource-btn disabled" href="#" aria-disabled="true">Paper</a>
-      <a class="resource-btn disabled" href="#" aria-disabled="true">arXiv</a>
+      <!-- Paper = arXiv PDF, arXiv = abstract page (arXiv:2612.09978, v1 2026-12-06). Code = repo created by the author 2026-11-30 (README only for now) -->
+      <a class="resource-btn" href="https://arxiv.org/pdf/2612.09978" target="_blank" rel="noopener">Paper</a>
+      <a class="resource-btn" href="https://arxiv.org/abs/2612.09978" target="_blank" rel="noopener">arXiv</a>
       <a class="resource-btn" href="https://github.com/ychgoaround/GenComplete" target="_blank" rel="noopener">Code</a>
       <a class="resource-btn" href="#video">Video</a>
     </div>
@@ -374,16 +374,21 @@ body.dark .theme-toggle { background: #222; border-color: #333; color: #ccc; box
   </div>
 </section>
 
-<!-- CITATION (TODO: arXiv / venue entry once public) -->
+<!-- CITATION: arXiv entry (2612.09978); replace by the venue entry once published -->
 <section class="sec sec-alt" id="citation">
   <div class="sec-inner">
     <h2 class="sec-title">BibTeX</h2>
     <div class="bib-box">
       <button class="copy-btn" type="button" id="copy-bib">&#9112; Copy</button>
 <pre id="bibtex-text">@misc{chi2026gencomplete,
-  title  = {GenComplete: Scan Completion with Generative Shape Priors},
-  author = {Chi, Yu and Meng, Quan and Hladk{\'y}, Jozef and Dai, Angela and Nie{\ss}ner, Matthias},
-  year   = {2026}
+  title         = {{GenComplete}: Scan Completion with Generative Shape Priors},
+  author        = {Chi, Yu and Meng, Quan and Hladk{\'y}, Jozef
+                   and Dai, Angela and Nie{\ss}ner, Matthias},
+  year          = {2026},
+  eprint        = {2612.09978},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.09978}
 }</pre>
     </div>
   </div>
