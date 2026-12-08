@@ -104,6 +104,52 @@
                     </p>
                   </td>
                 </tr>
+                <tr onmouseout="c3po_stop()" onmouseover="c3po_start()">
+                  <td style="padding:40px;width:25%;vertical-align:middle;">
+                    <!-- thumbnail: partial views of objects; hover shows their pairwise distances (the two images of the C3PO entry
+                         on Dominik Muhle's publication page, converted from SVG to JPG) -->
+                    <div class="one">
+                      <div class="two" id="c3po_image">
+                        <img src="images/c3po_hover.jpg" alt="C3PO: pairwise distances between partial views" style="width:200px;height:160px;object-fit:contain;">
+                      </div>
+                      <img src="images/c3po.jpg" alt="C3PO: partial views of objects" style="width:200px;height:160px;object-fit:contain;">
+                    </div>
+                    <script type="text/javascript">
+                      function c3po_start() {
+                        document.getElementById('c3po_image').style.opacity = "1";
+                      }
+
+                      function c3po_stop() {
+                        document.getElementById('c3po_image').style.opacity = "0";
+                      }
+                      c3po_stop();
+                    </script>
+                  </td>
+                  <!-- overflow-wrap: on a phone some words of this entry are wider than the text column -->
+                  <td style="padding:20px;width:75%;vertical-align:middle;overflow-wrap:anywhere;">
+                    <div style="margin-top: -10px;">
+                      <span class="papertitle">C3PO: Canonicalization of 3D Pose from Partial Views with Generalizable Correspondence Features</span>
+                    </div>
+                    <br>
+                    <strong>Yu Chi</strong>,
+                    Leonhard Sommer,
+                    <a href="https://odunkel.github.io">Olaf D&uuml;nkel</a>,
+                    <a href="https://dominikmuhle.github.io">Dominik Muhle</a>,
+                    <a href="https://cvg.cit.tum.de/members/cremers">Daniel Cremers</a>,
+                    <a href="https://people.mpi-inf.mpg.de/~theobalt/">Christian Theobalt</a>,
+                    <a href="https://gvrl.mpi-inf.mpg.de/">Adam Kortylewski</a>
+                    <br>
+                    <em>3DV</em>, 2026
+                    <br>
+                    <a href="https://ieeexplore.ieee.org/document/11533341">paper</a>
+                    /
+                    <a href="https://openreview.net/pdf?id=lqzngsDnPj">OpenReview</a>
+                    <p></p>
+                    <p>
+                      Canonicalizing the 3D pose of objects from partial views with generalizable correspondence features.
+                    </p>
+                  </td>
+                </tr>
                 <tr onmouseout="nuvo_stop()" onmouseover="nuvo_start()">
                   <td style="padding:40px;width:25%;vertical-align:middle;">
                     <div class="one" style="margin-top: 5px;">
